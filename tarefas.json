@@ -1,0 +1,32 @@
+[
+  {
+    "id": 1,
+    "titulo": "Criar documentação",
+    "descricao": "Documentar o módulo de relatórios.",
+    "responsavel": "Ana",
+    "prioridade": "Alta",
+    "data": "28/12/2026",
+    "horario": "14:30",
+    "status": "Pendente"
+  },
+  {
+    "id": 2,
+    "titulo": "Reunião com equipe",
+    "descricao": "Alinhar entregas da semana.",
+    "responsavel": "Bruno",
+    "prioridade": "Média",
+    "data": "29/12/2026",
+    "horario": "09:00",
+    "status": "Em andamento"
+  },
+  {
+    "id": 3,
+    "titulo": "Enviar relatório",
+    "descricao": "Relatório mensal para a diretoria.",
+    "responsavel": "Carla",
+    "prioridade": "Baixa",
+    "data": "30/11/2026",
+    "horario": "17:00",
+    "status": "Concluída"
+  }
+]
